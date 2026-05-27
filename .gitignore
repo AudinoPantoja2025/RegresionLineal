@@ -1,0 +1,46 @@
+# --- Python ---
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# --- Java / Maven ---
+target/
+*.class
+*.jar
+*.war
+*.log
+hs_err_pid*
+*.iml
+.idea/
+
+# --- Node / Frontend ---
+node_modules/
+dist/
+build/
+.cache/
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# --- Environment ---
+.env
+.env.local
+.env.*.local
+
+# --- Temp / Test ---
+tmp/
+temp/
+test_*.py

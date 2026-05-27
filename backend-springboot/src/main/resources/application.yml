@@ -1,0 +1,33 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: regression-backend
+
+  dotenv:
+    location: ../.env
+
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: ${MONGODB_DATABASE:productos}
+
+  cassandra:
+    keyspace-name: ${CASSANDRA_KEYSPACE:persona}
+    contact-points: ${CASSANDRA_HOSTS:127.0.0.1}
+    port: ${CASSANDRA_PORT:9042}
+    local-datacenter: datacenter1
+    schema-action: CREATE_IF_NOT_EXISTS
+
+python:
+  service:
+    base-url: ${PYTHON_SERVICE_URL:http://localhost:5000}
+
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operationsSorter: method
